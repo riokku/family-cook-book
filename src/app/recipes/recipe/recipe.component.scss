@@ -746,9 +746,13 @@ ul, ol{
     font-size: 14px;
     font-weight: 700;
     // Short ingredients stay on one line, but a long one wraps inside its chip
-    // rather than running off the side of the panel on a phone.
+    // rather than running off the side of the panel on a phone. Balanced, so
+    // its two lines come out about the same length, and appFitWrappedText then
+    // pulls the chip in to the longer of them instead of leaving it as wide as
+    // the panel.
     max-width: 100%;
     overflow-wrap: anywhere;
+    text-wrap: balance;
   }
 }
 

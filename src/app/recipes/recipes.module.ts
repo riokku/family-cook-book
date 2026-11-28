@@ -17,6 +17,7 @@ import { LowerFirstLetterPipe } from "../shared/pipes/lower-first-letter.pipe";
 import { IngredientSanitizerPipe } from "../shared/pipes/single-quantity-check.pipe";
 import { IngredientAmountComponent } from "../shared/ingredient-amount/ingredient-amount.component";
 import { RelatedRecipesComponent } from "./related-recipes/related-recipes.component";
+import { FitWrappedTextDirective } from "../shared/directives/fit-wrapped-text.directive";
 
 @NgModule(
   {
@@ -31,7 +32,8 @@ import { RelatedRecipesComponent } from "./related-recipes/related-recipes.compo
       LowerFirstLetterPipe,
       IngredientSanitizerPipe,
       IngredientAmountComponent,
-      RelatedRecipesComponent
+      RelatedRecipesComponent,
+      FitWrappedTextDirective
     ],
     imports: [
       CommonModule,

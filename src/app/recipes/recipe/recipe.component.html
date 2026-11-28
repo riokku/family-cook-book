@@ -321,7 +321,7 @@
                     @if (step.stepIngredients?.length) {
                       <ul class="step-ingredient-list">
                         @for (si of step.stepIngredients; track si) {
-                          <li><app-ingredient-amount [amount]="si.ingredientAmount" [scale]="scale"></app-ingredient-amount>@if (si.ingredientMeasurementType && si.ingredientMeasurementType !== 'Count') {
+                          <li appFitWrappedText><app-ingredient-amount [amount]="si.ingredientAmount" [scale]="scale"></app-ingredient-amount>@if (si.ingredientMeasurementType && si.ingredientMeasurementType !== 'Count') {
                             {{ si.ingredientMeasurementType | ingredientSanitizer: si.ingredientAmount : scale | lowercase }}
                           } {{ si.ingredientName | lowerFirstLetter }}</li>
                         }
